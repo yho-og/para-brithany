@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Brithany ✨</title>
+    <style>
+        /* Paleta: Noche Estrellada (Azules profundos, morados y destellos amarillos) */
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at center, #14142f 0%, #0b0b1a 70%, #04040c 100%);
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Estrellas de fondo */
+        .star {
+            position: absolute;
+            background-color: #ffd700;
+            border-radius: 50%;
+            animation: twinkle linear infinite;
+        }
+
+        @keyframes twinkle {
+            0%, 100% { opacity: 0.2; transform: scale(0.8); }
+            50% { opacity: 1; transform: scale(1.2); box-shadow: 0 0 6px #ffd700; }
+        }
+
+        /* Contenedor Principal */
+        .container {
+            width: 85%;
+            max-width: 360px;
+            background: rgba(22, 18, 43, 0.85);
+            border: 1px solid #4a3475;
+            border-radius: 16px;
+            box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.7);
+            padding: 30px 22px;
+            text-align: center;
+            backdrop-filter: blur(12px);
+            z-index: 10;
+            transition: all 0.5s ease-in-out;
+            max-height: 85vh;
+            overflow-y: auto;
+        }
+
+        /* Tipografías y títulos sutiles */
+        h1 {
+            font-size: 1.5rem;
+            color: #ffd700;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 25px;
+        }
+
+        /* Botones formales y elegantes */
+        .btn-principal {
+            background: transparent;
+            color: #ffd700;
+            border: 1px solid #ffd700;
+            padding: 12px 28px;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .btn-principal:active {
+            background: rgba(255, 215, 0, 0.1);
+        }
+
+        .btn-espera {
+            background: #ffd700;
+            color: #0b0b1a;
+            border: none;
+            padding: 12px 20px;
+            font-size: 0.95rem;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 25px;
+            width: 100%;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-espera:active {
+            transform: scale(0.98);
+        }
+
+        .hidden {
+            display: none;
+            opacity: 0;
+        }
+
+        .fade-in {
+            animation: fadeInEffect 1s forwards;
+        }
+
+        @keyframes fadeInEffect {
+            to { opacity: 1; }
+        }
+
+        /* Párrafos y listado formal */
+        .texto-introductorio {
+            font-size: 1.05rem;
+            color: #d1c4e9;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .carta-contenido {
+            text-align: left;
+            border-left: 2px solid #5a3d91;
+            padding-left: 15px;
+            margin: 20px 0;
+        }
+
+        .carta-contenido p {
+            margin: 14px 0;
+            font-size: 0.98rem;
+            line-height: 1.6;
+            color: #e0e0ff;
+        }
+
+        .carta-contenido strong {
+            color: #ffd700;
+        }
+
+        /* Ventana de compromiso final */
+        .mensaje-final {
+            margin-top: 20px;
+            background: rgba(255, 215, 0, 0.05);
+            border: 1px dashed #ffd700;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            color: #ffd700;
+        }
+
+        /* Cerditos Flotantes */
+        .piggy {
+            position: absolute;
+            font-size: 26px;
+            user-select: none;
+            pointer-events: none;
+            z-index: 5;
+            animation: floatPig linear forwards;
+        }
+
+        @keyframes floatPig {
+            0% { transform: translateY(105vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.8; }
+            90% { opacity: 0.8; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container" id="card">
+        <!-- Pantalla 1: Inicio -->
+        <div id="pantalla-inicial">
+            <h1>¿Conoces a Brithany? ✨</h1>
+            <button class="btn-principal" onclick="revelarEsencia()">Brithany es:</button>
+        </div>
+
+        <!-- Pantalla 2: El Mensaje Verdadero -->
+        <div id="pantalla-mensaje" class="hidden">
+            <h1>Ella es... ✨</h1>
+            <p class="texto-introductorio">Una persona de una esencia verdaderamente valiosa y única.</p>
+            
+            <div class="carta-contenido">
+                <p><strong>Paciente y tranquila:</strong> Posee una calma sincera que transmite paz, recordándonos la serenidad que viene de lo alto.</p>
+                <p><strong>Bondadosa y amable:</strong> Su corazón siempre busca el bienestar del prójimo de una forma desinteresada.</p>
+                <p><strong>Alegre y humilde:</strong> Mantiene una sonrisa que ilumina con sencillez, sin pretensiones, reflejando su belleza interior.</p>
+                <p><strong>Sierva del Señor Jesús:</strong> Su fe y su caminar diario demuestran un compromiso real con Dios, inspirando a quienes la rodean.</p>
+            </div>
+
+            <!-- Botón de Promesa Final -->
+            <button class="btn-espera" id="btn-promesa" onclick="mostrarPromesa()">Voy a esperar el tiempo que sea necesario por ti</button>
+
+            <!-- Sección Oculta de la Promesa -->
+            <div id="seccion-promesa" class="mensaje-final hidden">
+                🤍 **Mi compromiso contigo:**  
+                Porque las cosas que valen la pena siguen el tiempo de Dios. No tengo prisa, mi respeto y mi apoyo hacia ti permanecen firmes en cada paso del camino.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Generador de estrellas sutiles
+        const numeroEstrellas = 50;
+        for (let i = 0; i < numeroEstrellas; i++) {
+            const estrella = document.createElement('div');
+            estrella.classList.add('star');
+            const tamaño = Math.random() * 2.5 + 1;
+            estrella.style.width = tamaño + 'px';
+            estrella.style.height = tamaño + 'px';
+            estrella.style.left = Math.random() * 100 + 'vw';
+            estrella.style.top = Math.random() * 100 + 'vh';
+            estrella.style.animationDelay = Math.random() * 5 + 's';
+            estrella.style.animationDuration = Math.random() * 3 + 2 + 's';
+            document.body.appendChild(estrella);
+        }
+
+        // Revelar la carta y activar cerditos
+        function revelarEsencia() {
+            document.getElementById('pantalla-inicial').style.display = 'none';
+            const mensaje = document.getElementById('pantalla-mensaje');
+            mensaje.style.display = 'block';
+            mensaje.classList.add('fade-in');
+
+            setInterval(lanzarCerdito, 700);
+        }
+
+        // Mostrar el mensaje de espera al hacer clic
+        function mostrarPromesa() {
+            const promesa = document.getElementById('seccion-promesa');
+            const boton = document.getElementById('btn-promesa');
+            
+            boton.style.display = 'none'; 
+            promesa.style.display = 'block';
+            promesa.classList.add('fade-in');
+            
+            setTimeout(() => {
+                const tarjeta = document.getElementById('card');
+                tarjeta.scrollTo({ top: tarjeta.scrollHeight, behavior: 'smooth' });
+            }, 100);
+        }
+
+        // Cerditos flotantes estéticos
+        function lanzarCerdito() {
+            const cerdito = document.createElement('div');
+            cerdito.classList.add('piggy');
+            const modelosCerditos = ['🐷', '🐽', '🐖'];
+            cerdito.innerText = modelosCerditos[Math.floor(Math.random() * modelosCerditos.length)];
+            cerdito.style.left = Math.random() * 85 + 'vw';
+            cerdito.style.animationDuration = Math.random() * 4 + 5 + 's';
+            document.body.appendChild(cerdito);
+            setTimeout(() => { cerdito.remove(); }, 9000);
+        }
+    </script>
+</body>
+</html>
